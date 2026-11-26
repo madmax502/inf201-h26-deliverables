@@ -32,9 +32,9 @@ scripts and shows the output.
 - `requirements.txt`: pinned dependencies; Python 3.12.
 - `ai_bruk.md`: description of AI use in English.
 
-The submission also contains a PDF of the notebook, a PDF of `ai_bruk.md` and
-a Git commit-log snapshot. These submission-only files are kept outside the
-repository.
+The submission also contains a PDF of the notebook, a link to the repository
+and a Git commit-log snapshot. These submission-only files are kept outside
+the repository.
 
 ## Collaboration
 
