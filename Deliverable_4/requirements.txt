@@ -1,0 +1,8 @@
+# Python 3.12; separate virtual environment: Deliverable_4/.venv
+# The classes only use the standard library; pytest runs the tests and the
+# other packages run the notebook
+pytest==9.2.0
+ipykernel==7.4.0
+nbformat==5.11.1
+nbclient==0.11.0
+nbconvert==7.17.2

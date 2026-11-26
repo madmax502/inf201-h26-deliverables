@@ -1,5 +1,8 @@
-from Deliverable_4 import Fraction
+"""pytest tests for the Fraction class in Deliverable_4.py (Task 2)."""
+
 import pytest
+
+from Deliverable_4 import Fraction
 
 
 def test_fraction_initialization():

@@ -1,5 +1,8 @@
-from Deliverable_4 import Temperature
+"""pytest tests for the Temperature class in Deliverable_4.py (Task 1)."""
+
 import pytest
+
+from Deliverable_4 import Temperature
 
 
 # 1. Initialization
