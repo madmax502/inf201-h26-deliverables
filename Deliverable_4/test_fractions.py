@@ -1,6 +1,5 @@
 from Deliverable_4 import Fraction
-
-import pytest 
+import pytest
 
 
 def test_fraction_initialization():
@@ -55,19 +54,50 @@ def test_fraction_addition():
 def test_fraction_subtraction():
     frac1 = Fraction(1, 2)
     frac2 = Fraction(1, 3)
-    result = frac1 -_frac2
+    result = frac1 - frac2
     assert result == Fraction(1, 6)
 
 
 def test_fraction_multiplication():
     frac1 = Fraction(1, 2)
     frac2 = Fraction(2, 3)
-    result = frac1 *_frac2
+    result = frac1 * frac2
     assert result == Fraction(1, 3)
 
 
 def test_fraction_division():
     frac1 = Fraction(1, 2)
-   _frac2 = Fraction(2, 3)
-    result =_frac1 /_frac2
+    frac2 = Fraction(2, 3)
+    result = frac1 / frac2
     assert result == Fraction(3, 4)
+
+
+def test_invalid_denominator():
+    with pytest.raises(ValueError):
+        Fraction(1, 0)
+
+    with pytest.raises(ValueError):
+        Fraction(1, -2)
+
+
+def test_invalid_type():
+    with pytest.raises(TypeError):
+        Fraction(1.5, 2)
+
+    with pytest.raises(TypeError):
+        Fraction(1, 2.5)
+
+
+def test_division_by_zero():
+    with pytest.raises(ZeroDivisionError):
+        Fraction(1, 2) / Fraction(0, 1)
+
+
+def test_fraction_str():
+    frac = Fraction(1, 2)
+    assert str(frac) == "1/2"
+
+
+def test_fraction_repr():
+    frac = Fraction(1, 2)
+    assert repr(frac) == "Fraction(1, 2)"
