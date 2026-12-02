@@ -39,6 +39,7 @@ kernel, and run all cells from the top.
 - `generate_data.py`: given script that simulates the noisy sensor data
   (60 Hz interference and Gaussian noise, fixed random seed).
 - `requirements.txt`: pinned dependencies; Python 3.13.
+- `ai_bruk.md`: description of AI use in English.
 
 The submission also contains a PDF of the notebook, a link to the repository
 and a Git commit-log snapshot. These submission-only files are kept outside
